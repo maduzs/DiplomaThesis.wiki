@@ -1,6 +1,9 @@
 ## ObjectType
 For button recognition, the field **"objectType"** must have a value of : **"button"**.
 
+## OnClick Action
+The field **"onClick"** represents the button action. The field **"params"** represents the parameters, which will be passed into the **onClick** function
+
 ## JSON schema of button:
 ```
 {
