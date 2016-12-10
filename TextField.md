@@ -5,13 +5,9 @@ For textField recognition, the field **"objectType"** must have a value of : **"
 
 ```
 {
-
   "$schema": "http://json-schema.org/draft-04/schema#",
-
   "type": "object",
-
   "properties": {
-
     "objectId": {
       "type": "integer"
     },
@@ -39,7 +35,13 @@ For textField recognition, the field **"objectType"** must have a value of : **"
         "height": {
           "type": "integer"
         }
-      }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ]
     },
     "constraints": {
       "type": "array",
@@ -55,7 +57,12 @@ For textField recognition, the field **"objectType"** must have a value of : **"
           "toObjectId": {
             "type": "integer"
           }
-        }
+        },
+        "required": [
+          "anchor",
+          "constant",
+          "toObjectId"
+        ]
       }
     },
     "textColor": {
@@ -73,6 +80,17 @@ For textField recognition, the field **"objectType"** must have a value of : **"
     "textAlignment": {
       "type": "string"
     }
-  }
+  },
+  "anyOf": [
+     {"required" : ["frame"] },
+     {"required" : ["constraints"] }
+  ],
+  "required": [
+    "objectId",
+    "objectType",
+    "text",
+    "frame",
+    "constraints"
+  ]
 }
 ```
