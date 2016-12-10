@@ -32,6 +32,15 @@ The sent Object is printed out in the applications console. This can by any obje
 
 ### registerObject(string);
 
+The registerObject function is called at the initialization, when a custom class is registered into the context. The string value **must be identical**, as the **object name** in window object.
+
+Example:
+``` 
+class JS { }
+window.js = new JS()
+JS_COMMUNICATOR.registerObject("js")
+``` 
+
 ### addUIElement(Object);
 
 ### updateUIElement(Object);
