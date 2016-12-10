@@ -1,4 +1,6 @@
-JSON schema of button:
+# Button
+
+## JSON schema of button:
 
 {
 
@@ -83,3 +85,5 @@ JSON schema of button:
 
   }
 }
+
+## Specific attributes
