@@ -1,6 +1,15 @@
 ## ObjectType
 For label recognition, the field **"objectType"** must have a value of : **"label"**.
 
+## Text alignment
+* center
+* left
+* right
+* natural
+* justified
+
+[NSTextAlignment](https://developer.apple.com/reference/uikit/nstextalignment)
+
 ## JSON schema of Label:
 
 ```
