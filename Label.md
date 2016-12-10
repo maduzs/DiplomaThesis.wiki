@@ -5,13 +5,9 @@ For label recognition, the field **"objectType"** must have a value of : **"labe
 
 ```
 {
-
   "$schema": "http://json-schema.org/draft-04/schema#",
-
   "type": "object",
-
   "properties": {
-
     "objectId": {
       "type": "integer"
     },
@@ -39,7 +35,13 @@ For label recognition, the field **"objectType"** must have a value of : **"labe
         "height": {
           "type": "integer"
         }
-      }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ]
     },
     "constraints": {
       "type": "array",
@@ -55,7 +57,12 @@ For label recognition, the field **"objectType"** must have a value of : **"labe
           "toObjectId": {
             "type": "integer"
           }
-        }
+        },
+        "required": [
+          "anchor",
+          "constant",
+          "toObjectId"
+        ]
       }
     },
     "textColor": {
@@ -73,6 +80,17 @@ For label recognition, the field **"objectType"** must have a value of : **"labe
     "textAlignment": {
       "type": "string"
     }
-  }
+  },
+  "anyOf": [
+     {"required" : ["frame"] },
+     {"required" : ["constraints"] }
+  ],
+  "required": [
+    "objectId",
+    "objectType",
+    "text",
+    "frame",
+    "constraints"
+  ]
 }
 ```
