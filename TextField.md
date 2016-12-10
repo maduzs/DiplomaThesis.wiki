@@ -1,3 +1,6 @@
+## ObjectType
+For button recognition, the field **"objectType"** must have a value of : **"textField"**.
+
 ## JSON schema of TextField:
 
 ```
