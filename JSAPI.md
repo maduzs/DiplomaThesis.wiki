@@ -42,6 +42,8 @@ JS_COMMUNICATOR.registerObject("js")
 ``` 
 
 ### addUIElement(Object);
+The addUIElement function sends objects to be added and rendered into the application
+The Object structure is the same as the object in **sendResponse **function mentioned above.
 
 ### updateUIElement(Object);
 
