@@ -23,10 +23,9 @@ Allowed string values for field **"anchor"** :
 * centerX
 * centerY
 * width
-
-* bottom
-
-* bottom
+* height
+* leading
+* trailing
 
 More information in Apple's documentation: [Auto Layout](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/AutolayoutPG/ProgrammaticallyCreatingConstraints.html)
 ## JSON schema of button:
