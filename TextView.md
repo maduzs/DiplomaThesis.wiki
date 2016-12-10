@@ -4,13 +4,9 @@ For textView recognition, the field **"objectType"** must have a value of : **"t
 ## JSON schema of TextView:
 ```
 {
-
   "$schema": "http://json-schema.org/draft-04/schema#",
-
   "type": "object",
-
   "properties": {
-
     "objectId": {
       "type": "integer"
     },
@@ -38,7 +34,13 @@ For textView recognition, the field **"objectType"** must have a value of : **"t
         "height": {
           "type": "integer"
         }
-      }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ]
     },
     "constraints": {
       "type": "array",
@@ -54,7 +56,12 @@ For textView recognition, the field **"objectType"** must have a value of : **"t
           "toObjectId": {
             "type": "integer"
           }
-        }
+        },
+        "required": [
+          "anchor",
+          "constant",
+          "toObjectId"
+        ]
       }
     },
     "textColor": {
@@ -72,6 +79,17 @@ For textView recognition, the field **"objectType"** must have a value of : **"t
     "textAlignment": {
       "type": "string"
     }
-  }
+  },
+  "anyOf": [
+     {"required" : ["frame"] },
+     {"required" : ["constraints"] }
+  ],
+  "required": [
+    "objectId",
+    "objectType",
+    "text",
+    "frame",
+    "constraints"
+  ]
 }
 ```
