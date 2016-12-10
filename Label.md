@@ -1,3 +1,8 @@
+# Label
+
+## JSON schema of Label:
+
+
 {
 
   "$schema": "http://json-schema.org/draft-04/schema#",
