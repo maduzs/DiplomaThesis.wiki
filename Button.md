@@ -31,7 +31,7 @@ class JS2 {
   evaluateInAnotherClass(param1, param2, param3) {  }
 }
 ``` 
-
+**js2** has to exist in a context in a window object
 
 ## Color and Alpha format
 The fields: **"textColor"** and **"backgroundColor"** have o format of RGBA in an array, example:` [255,255,255,1]`
