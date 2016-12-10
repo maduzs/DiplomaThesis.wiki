@@ -16,7 +16,7 @@ In order to succesfully register an object, the object must have a required **re
 ```
 render(){
    var render = {
-      uiElements : [this.button]
+      uiElements : [this.button1, this.button2]
     };
 
    JS_COMMUNICATOR.sendResponse(render);
