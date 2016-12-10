@@ -45,6 +45,14 @@ JS_COMMUNICATOR.registerObject("js")
 The addUIElement function sends objects to be added and rendered into the application
 The Object structure is the same as the object in **sendResponse** function mentioned above.
 
+Example of adding a Button: 
+``` 
+// we assume, this function is called on button tap, and the parameter is an UI object Button
+addElement(param){
+  var msg = { uiElements : [param] }
+  JS_COMMUNICATOR.addUIElement(msg)
+}
+``` 
 ### updateUIElement(Object);
 The updateUIElement function sends objects to be updated and rendered into the application.
 The Object structure is the following:
@@ -78,7 +86,7 @@ The required **"objectId"** field specifies the identifier of the object, which 
 
 Example of simple update. Update of the title and constraints field.
 ``` 
-// we assume, that this function is called on button tap, and the parameter is an UI object Button
+// we assume, this function is called on button tap, and the parameter is an UI object Button
 updateElement(param){
   param.title = "myUpdatedTitle"
   param.constraints = [
@@ -112,7 +120,7 @@ JS_COMMUNICATOR.deleteUIElement(this.button1, this.label1)
 ``` 
 
 ### destroy(string);
-The destroy function removes the JavaScript class from context. The string value **must be identical** to the **object name** in window object and cannot be the same object, the function is called from.
+The destroy function removes the JavaScript class from context. The string value **must be identical** to the **object name** in window object and cannot be the same object, as the object, the function called from.
 
 Example:
 ```
