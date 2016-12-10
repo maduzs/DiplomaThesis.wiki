@@ -6,7 +6,7 @@ The field **"onClick"** represents the button action. The field **"params"** rep
 
 The **"onClick"** field specifies the function name, which will be evaluated when the button is tapped. Apart from function name, a class name can also be specified, if the evaluation of another classes function is desired.
 
-The **"params"** field represent the specified parameters, which will be sent to the **"onClick"** function. Parameter can be any object, including UI elements.
+The **"params"** field represent the specified parameters, which will be sent to the **"onClick"** function. Parameter can be **any object**, including UI elements.
 
 Example:
 ``` 
