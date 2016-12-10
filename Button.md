@@ -9,9 +9,7 @@ The fields: **"textColor"** and **"backgroundColor"** have o format of RGBA in a
 
 The field: **"alpha"** can have a range from `0` to `1`
 
-## Text alignment
 
-[NSTextAlignment](https://developer.apple.com/reference/uikit/nstextalignment)
 
 
 ## Constraints
