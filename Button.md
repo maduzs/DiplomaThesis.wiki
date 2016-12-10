@@ -16,7 +16,8 @@ params : ["test", 10, this.button1]
 
 Will evaluate the function
 ``` 
-evaluate(param1, param2, param3){ }
+evaluate(param1, param2, param3) { 
+}
 ``` 
 
 Class example:
@@ -28,7 +29,9 @@ params : ["test", 10, this.button1]
 Will evaluate the function of class **js2**
 ``` 
 class JS2 {
-  evaluateInAnotherClass(param1, param2, param3){ }
+  evaluateInAnotherClass(param1, param2, param3) { 
+
+  }
 }
 ``` 
 
