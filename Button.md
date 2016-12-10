@@ -1,3 +1,6 @@
+## ObjectType
+For button recognition, the field **"objectType"** must have a value of : **"button"**.
+
 ## JSON schema of button:
 ```
 {
@@ -83,4 +86,3 @@
   }
 }
 ```
-## Specific attributes
