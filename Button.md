@@ -27,6 +27,8 @@ Allowed string values for field **"anchor"** :
 * leading
 * trailing
 
+The **"anchor"** constraint type is set according to the **"constant"** field value.
+
 More information in Apple's documentation: [Auto Layout](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/AutolayoutPG/ProgrammaticallyCreatingConstraints.html)
 ## JSON schema of button:
 ``` 
