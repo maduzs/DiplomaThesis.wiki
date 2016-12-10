@@ -47,7 +47,7 @@ The Object structure is the same as the object in **sendResponse** function ment
 
 Example of adding a Button: 
 ``` 
-// we assume, this function is called on button tap, and the parameter is an UI object Button
+// we assume, this function is called, and the parameter is an UI object Button
 addElement(param){
   var msg = { uiElements : [param] }
   JS_COMMUNICATOR.addUIElement(msg)
@@ -101,7 +101,7 @@ updateElement(param){
 
 Example of tranformation. Transformation of a Button into a Label.
 ``` 
-// we assume, that this function is called on button tap, the parameter is an UI object Button, and the label1 exists
+// we assume, that this function is called, the parameter is an UI object Button, and the label1 exists
 updateElement(param){
   param = this.label1
   param.text = "transformedButton"
