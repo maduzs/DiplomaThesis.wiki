@@ -4,22 +4,21 @@ The newly registered window object name is than sent as a string to the JSAPI, c
   
 Example of object registration:
 
-`class JS { }`
+```
+class JS { }
+window.js = new JS()
 
-`window.js = new JS()`
-
-`JS_COMMUNICATOR.registerObject("js")`
+JS_COMMUNICATOR.registerObject("js")
+```
 
 In order to succesfully register an object, the object must have a required **render()** function, which sends an array of UI objects to JSAPI, calling the **sendResponse()** function.
 
-`render(){`
+```
+render(){
+   var render = {
+      uiElements : [this.button]
+    };
 
-    `var render = {`
-
-      `uiElements : [this.button]`
-
-    `};`
-
-    `JS_COMMUNICATOR.sendResponse(render);`
-
-`}`
+   JS_COMMUNICATOR.sendResponse(render);
+}
+```
