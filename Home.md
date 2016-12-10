@@ -1,11 +1,13 @@
-[Initialization](https://github.com/maduzs/DiplomaThesis/wiki/Initialization)
+More information about specific documentation can be found in the following list:
 
-[Button](https://github.com/maduzs/DiplomaThesis/wiki/Button)
+* [Initialization](https://github.com/maduzs/DiplomaThesis/wiki/Initialization)
 
-[Label](https://github.com/maduzs/DiplomaThesis/wiki/Label)
+* [Button](https://github.com/maduzs/DiplomaThesis/wiki/Button)
 
-[TextField](https://github.com/maduzs/DiplomaThesis/wiki/TextField)
+* [Label](https://github.com/maduzs/DiplomaThesis/wiki/Label)
 
-[TextView](https://github.com/maduzs/DiplomaThesis/wiki/TextView)
+* [TextField](https://github.com/maduzs/DiplomaThesis/wiki/TextField)
 
-[JSAPI](https://github.com/maduzs/DiplomaThesis/wiki/JSAPI)
+* [TextView](https://github.com/maduzs/DiplomaThesis/wiki/TextView)
+
+* [JSAPI](https://github.com/maduzs/DiplomaThesis/wiki/JSAPI)
