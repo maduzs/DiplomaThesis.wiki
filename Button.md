@@ -38,9 +38,6 @@ The fields: **"textColor"** and **"backgroundColor"** have o format of RGBA in a
 
 The field: **"alpha"** can have a range from `0` to `1`
 
-
-
-
 ## Constraints
 Constraints are defined as an array of objects.
 
