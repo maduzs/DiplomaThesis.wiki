@@ -1,3 +1,6 @@
+## ObjectType
+For button recognition, the field **"objectType"** must have a value of : **"textView"**.
+
 ## JSON schema of TextView:
 ```
 {
