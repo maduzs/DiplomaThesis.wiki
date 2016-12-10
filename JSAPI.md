@@ -1,13 +1,13 @@
-sendResponse(string);
+### sendResponse(Object);
 
-sendAsyncResponse(text);
+### sendAsyncResponse(Object);
 
-registerObject(String);
+### registerObject(string);
 
-addUIElement(msg);
+### addUIElement(Object);
 
-updateUIElement(msg);
+### updateUIElement(Object);
 
-deleteUIElement(msg);
+### deleteUIElement(Object);
 
-destroy(string);
+### destroy(string);
