@@ -5,7 +5,7 @@ All the functions can be called with an **Arbitrary number of parameters**.
 The sendResponse function is called from the mandatory render() function of custom class. The function sends an object/s for rendering. This happens at the application initialization.
 
 The Object structure is following:
-
+``` 
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
   "type": "object",
@@ -22,6 +22,9 @@ The Object structure is following:
     "uiElements"
   ]
 } 
+``` 
+
+The required "uiElements" field must be a valid UI Element object (Button, Label, TextField, TextView).
 
 ### sendAsyncResponse(Object);
 
