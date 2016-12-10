@@ -1,3 +1,5 @@
+[Initialization](https://github.com/maduzs/DiplomaThesis/wiki/Initialization)
+
 [Button](https://github.com/maduzs/DiplomaThesis/wiki/Button)
 
 [Label](https://github.com/maduzs/DiplomaThesis/wiki/Label)
