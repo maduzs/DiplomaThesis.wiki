@@ -13,10 +13,24 @@ The field: **"alpha"** can have a range from `0` to `1`
 
 
 ## Constraints
+Constraints are defined as an array of objects.
 
+Constraints can be set either relative to the screen, or relative to another element. The elementId must be specified for field **"toObjectId"**.
 
+Allowed string values for field **"anchor"** :
+* bottom
+* top
+* centerX
+* centerY
+* width
+
+* bottom
+
+* bottom
+
+More information in Apple's documentation: [Auto Layout](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/AutolayoutPG/ProgrammaticallyCreatingConstraints.html)
 ## JSON schema of button:
-```
+``` 
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
   "type": "object",
@@ -73,8 +87,7 @@ The field: **"alpha"** can have a range from `0` to `1`
         },
         "required": [
           "anchor",
-          "constant",
-          "toObjectId"
+          "constant"
         ]
       }
     },
