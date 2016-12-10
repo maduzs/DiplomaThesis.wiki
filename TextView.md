@@ -1,5 +1,3 @@
-# TextView
-
 ## JSON schema of TextView:
 
 {
