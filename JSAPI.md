@@ -76,9 +76,30 @@ The Object structure is the following:
 
 The required **"objectId"** field specifies the identifier of the object, which will be updated. If additional fields are specified, they will be updated accordingly. It is **possible** to change the whole object to a **different type**.
 
-Example:
+Example of update:
 ``` 
-// we 
+// we assume, that this function is called on button tap, and the parameter is an UI object Button
+updateElement(param){
+  param.title = "myUpdatedTitle"
+  param.constraints = [
+    {anchor: "centerX", constant: 0},
+    {anchor: "centerY", constant: 0},
+    {anchor: "width", constant: 100},
+    {anchor: "height", constant: 50},
+  ]
+  JS_COMMUNICATOR.updateUIElement(param)
+}
+``` 
+
+Example of tranformation:
+``` 
+// we assume, that this function is called on button tap, the parameter is an UI object Button, and the label1 exists
+updateElement(param){
+  param = this.label1
+  param.text = "transformedButton"
+  param.alpha = 0.5
+  JS_COMMUNICATOR.updateUIElement(param)
+}
 
 ``` 
 
