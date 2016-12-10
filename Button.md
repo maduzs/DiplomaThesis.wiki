@@ -102,10 +102,10 @@ The field: **"alpha"** can have a range from `0` to `1`
       }
     }
   },
-  "anyOf" : [
+  "anyOf": [
      {"required" : ["frame"] },
-     {"required" : ["constraints"] },
-  ]
+     {"required" : ["constraints"] }
+  ],
   "required": [
     "objectId",
     "objectType",
