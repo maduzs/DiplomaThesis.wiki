@@ -43,9 +43,44 @@ JS_COMMUNICATOR.registerObject("js")
 
 ### addUIElement(Object);
 The addUIElement function sends objects to be added and rendered into the application
-The Object structure is the same as the object in **sendResponse **function mentioned above.
+The Object structure is the same as the object in **sendResponse** function mentioned above.
 
 ### updateUIElement(Object);
+The updateUIElement function sends objects to be updated and rendered into the application.
+The Object structure is the following:
+``` 
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "uiElements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "objectId": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "objectId"
+        ]
+      }
+    }
+  },
+  "required": [
+    "uiElements"
+  ]
+}
+``` 
+
+The required **"objectId"** field specifies the identifier of the object, which will be updated. If additional fields are specified, they will be updated accordingly. It is **possible** to change the whole object to a **different type**.
+
+Example:
+``` 
+// we 
+
+``` 
 
 ### deleteUIElement(Object);
 
