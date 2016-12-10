@@ -1,5 +1,3 @@
-# TextField
-
 ## JSON schema of TextField:
 
 
