@@ -1,5 +1,5 @@
 ## ObjectType
-For button recognition, the field **"objectType"** must have a value of : **"label"**.
+For label recognition, the field **"objectType"** must have a value of : **"label"**.
 
 ## JSON schema of Label:
 
