@@ -8,7 +8,7 @@ For label recognition, the field **"objectType"** must have a value of : **"labe
 * natural
 * justified
 
-[NSTextAlignment](https://developer.apple.com/reference/uikit/nstextalignment)
+More information in Apple's documentation: [NSTextAlignment](https://developer.apple.com/reference/uikit/nstextalignment)
 
 ## JSON schema of Label:
 
