@@ -4,6 +4,35 @@ For button recognition, the field **"objectType"** must have a value of : **"but
 ## OnClick Action
 The field **"onClick"** represents the button action. The field **"params"** represents the parameters, which will be passed into the **onClick** function
 
+The **"onClick"** field specifies the function name, which will be evaluated when the button is tapped. Apart from function name, a class name can also be specified, if the evaluation of another classes function is desired.
+
+The **"params"** field represent the specified parameters, which will be sent to the **"onClick"** function. Parameter can be any object, including UI elements.
+
+Example:
+``` 
+onClick : "evaluate"
+params : ["test", 10, this.button1]
+``` 
+
+Will evaluate the function
+``` 
+evaluate(param1, param2, param3){ }
+``` 
+
+Class example:
+``` 
+onClick : "js2.evaluateInAnotherClass"
+params : ["test", 10, this.button1]
+``` 
+
+Will evaluate the function of class **js2**
+``` 
+class JS2 {
+  evaluateInAnotherClass(param1, param2, param3){ }
+}
+``` 
+
+
 ## Color and Alpha format
 The fields: **"textColor"** and **"backgroundColor"** have o format of RGBA in an array, example:` [255,255,255,1]`
 
