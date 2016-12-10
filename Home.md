@@ -1,4 +1,6 @@
-More information about specific documentation can be found in the following list:
+## JavaScript context
+
+More information about specific documentation of JavaScript context can be found in the following list:
 
 * [Initialization](https://github.com/maduzs/DiplomaThesis/wiki/Initialization)
 
