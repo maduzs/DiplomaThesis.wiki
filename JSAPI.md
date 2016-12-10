@@ -2,7 +2,7 @@ sendResponse(string);
 
 sendAsyncResponse(text);
 
-registerObject(msg);
+registerObject(String);
 
 addUIElement(msg);
 
