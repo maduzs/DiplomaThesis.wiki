@@ -4,6 +4,11 @@ For button recognition, the field **"objectType"** must have a value of : **"but
 ## OnClick Action
 The field **"onClick"** represents the button action. The field **"params"** represents the parameters, which will be passed into the **onClick** function
 
+## Color and Alpha format
+The fields: **"textColor"** and **"backgroundColor"** have o format of RGBA in an array, example:` [255,255,255,1]`
+
+The field: **"alpha"** can have a range from `0` to `1`
+
 ## JSON schema of button:
 ```
 {
