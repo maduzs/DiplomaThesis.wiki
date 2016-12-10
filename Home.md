@@ -1,1 +1,1 @@
-Documentation
+Button[Button](https://github.com/maduzs/DiplomaThesis/wiki/Button)
