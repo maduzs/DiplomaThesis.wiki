@@ -1,6 +1,36 @@
 ## ObjectType
 For textField recognition, the field **"objectType"** must have a value of : **"textField"**.
 
+## Text alignment
+Accepted string values are: 
+* center
+* left
+* right
+* natural
+* justified
+
+More information in Apple's documentation: [NSTextAlignment](https://developer.apple.com/reference/uikit/nstextalignment)
+
+## Constraints
+Constraints are defined as an array of objects.
+
+Constraints can be set either relative to the screen, or relative to another element. The elementId must be specified for field **"toObjectId"**.
+
+Allowed string values for field **"anchor"** :
+* bottom
+* top
+* centerX
+* centerY
+* width
+* height
+* leading
+* trailing
+
+The **"anchor"** constraint type is set according to the **"constant"** field value.
+
+More information in Apple's documentation: [Auto Layout](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/AutolayoutPG/ProgrammaticallyCreatingConstraints.html) and in [Auto Layout Guide](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraintsinInterfaceBuidler.html)
+
+
 ## JSON schema of TextField:
 
 ```
