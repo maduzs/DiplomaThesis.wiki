@@ -24,7 +24,7 @@ The Object structure is following:
 } 
 ``` 
 
-The required "uiElements" field must be a valid UI Element object (Button, Label, TextField, TextView).
+The required "uiElements" field must be a valid UI Element object ([Button](https://github.com/maduzs/DiplomaThesis/wiki/Button), [Label](https://github.com/maduzs/DiplomaThesis/wiki/Label), [TextField](https://github.com/maduzs/DiplomaThesis/wiki/TextField), [TextView](https://github.com/maduzs/DiplomaThesis/wiki/TextView)).
 
 ### sendAsyncResponse(Object);
 
