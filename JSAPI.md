@@ -76,7 +76,7 @@ The Object structure is the following:
 
 The required **"objectId"** field specifies the identifier of the object, which will be updated. If additional fields are specified, they will be updated accordingly. It is **possible** to change the whole object to a **different type**.
 
-Example of update:
+Example of simple update. Update of the title and constraints field.
 ``` 
 // we assume, that this function is called on button tap, and the parameter is an UI object Button
 updateElement(param){
@@ -91,7 +91,7 @@ updateElement(param){
 }
 ``` 
 
-Example of tranformation:
+Example of tranformation. Transformation of a Button into a Label.
 ``` 
 // we assume, that this function is called on button tap, the parameter is an UI object Button, and the label1 exists
 updateElement(param){
