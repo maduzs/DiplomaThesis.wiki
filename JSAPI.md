@@ -101,7 +101,7 @@ updateElement(param){
 
 Example of tranformation. Transformation of a Button into a Label.
 ``` 
-// we assume, that this function is called, the parameter is an UI object Button, and the _label1_ object exists
+// we assume, that this function is called, the parameter is an UI object Button, and the label1 object exists
 updateElement(param){
   param = this.label1
   param.text = "transformedButton"
