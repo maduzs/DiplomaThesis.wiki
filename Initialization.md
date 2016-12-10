@@ -1,4 +1,4 @@
-To register a custom object to the JavaScript context, the created class must be registered into the **window **object. 
+To register a custom object to the JavaScript context, the created class must be registered into the **window** object. 
 
 The newly registered window object name is than sent as a string to the JSAPI, calling the **registerObject** function.
   
