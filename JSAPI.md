@@ -32,7 +32,7 @@ The sent Object is printed out in the applications console. This can by any obje
 
 ### registerObject(string);
 
-The registerObject function is called at the initialization, when a custom class is registered into the context. The string value **must be identical**, as the **object name** in window object.
+The registerObject function is called at the initialization, when a custom class is registered into the context. The string value **must be identical** to the **object name** in window object.
 
 Example:
 ``` 
@@ -104,5 +104,17 @@ updateElement(param){
 ``` 
 
 ### deleteUIElement(Object);
+The deleteUIElement function sends objects to be deleted. The Object parameter is an UI object. Numerous elements can be deleted. Each element for deletion occupied one argument of deleteUIElement function.
+
+Example of deletion of 2 elements:
+``` 
+JS_COMMUNICATOR.deleteUIElement(this.button1, this.label1)
+``` 
 
 ### destroy(string);
+The destroy function removes the JavaScript class from context. The string value **must be identical** to the **object name** in window object and cannot be the same object, the function is called from.
+
+Example:
+```
+JS_COMMUNICATOR.destroy("js")
+```
