@@ -24,7 +24,7 @@ The field: **"alpha"** can have a range from `0` to `1`
     "alpha": {
       "type": "number"
     },
-    "text": {
+    "title": {
       "type": "string"
     },
     "frame": {
@@ -84,20 +84,34 @@ The field: **"alpha"** can have a range from `0` to `1`
         "type": "integer"
       }
     },
-    "textAlignment": {
+    "onClick": {
       "type": "string"
+    },
+    "params": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "objectId": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "objectId"
+        ]
+      }
     }
   },
-  "anyOf": [
+  "anyOf" : [
      {"required" : ["frame"] },
-     {"required" : ["constraints"] }
-  ],
+     {"required" : ["constraints"] },
+  ]
   "required": [
     "objectId",
     "objectType",
-    "text",
-    "frame",
-    "constraints"
+    "title",
+    "onClick",
+    "params"
   ]
 }
 ```
