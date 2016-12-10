@@ -12,13 +12,9 @@ The field: **"alpha"** can have a range from `0` to `1`
 ## JSON schema of button:
 ```
 {
-
   "$schema": "http://json-schema.org/draft-04/schema#",
-
   "type": "object",
-
   "properties": {
-
     "objectId": {
       "type": "integer"
     },
@@ -28,7 +24,7 @@ The field: **"alpha"** can have a range from `0` to `1`
     "alpha": {
       "type": "number"
     },
-    "title": {
+    "text": {
       "type": "string"
     },
     "frame": {
@@ -46,7 +42,13 @@ The field: **"alpha"** can have a range from `0` to `1`
         "height": {
           "type": "integer"
         }
-      }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ]
     },
     "constraints": {
       "type": "array",
@@ -62,7 +64,12 @@ The field: **"alpha"** can have a range from `0` to `1`
           "toObjectId": {
             "type": "integer"
           }
-        }
+        },
+        "required": [
+          "anchor",
+          "constant",
+          "toObjectId"
+        ]
       }
     },
     "textColor": {
@@ -77,20 +84,20 @@ The field: **"alpha"** can have a range from `0` to `1`
         "type": "integer"
       }
     },
-    "onClick": {
+    "textAlignment": {
       "type": "string"
-    },
-    "params": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {
-          "objectId": {
-            "type": "integer"
-          }
-        }
-      }
     }
-  }
+  },
+  "anyOf": [
+     {"required" : ["frame"] },
+     {"required" : ["constraints"] }
+  ],
+  "required": [
+    "objectId",
+    "objectType",
+    "text",
+    "frame",
+    "constraints"
+  ]
 }
 ```
