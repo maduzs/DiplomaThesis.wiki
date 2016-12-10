@@ -2,6 +2,7 @@
 For label recognition, the field **"objectType"** must have a value of : **"label"**.
 
 ## Text alignment
+Accepted string values are: 
 * center
 * left
 * right
