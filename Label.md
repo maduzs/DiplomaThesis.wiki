@@ -1,5 +1,3 @@
-# Label
-
 ## JSON schema of Label:
 
 
