@@ -1,5 +1,5 @@
 ## JSON schema of button:
-
+```
 {
 
   "$schema": "http://json-schema.org/draft-04/schema#",
@@ -80,8 +80,7 @@
         }
       }
     }
-
   }
 }
-
+```
 ## Specific attributes
