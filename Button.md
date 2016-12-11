@@ -46,6 +46,8 @@ Constraints can be set either relative to the screen, or relative to another ele
 Allowed string values for field **"anchor"** :
 * bottom
 * top
+* left
+* right
 * centerX
 * centerY
 * width
