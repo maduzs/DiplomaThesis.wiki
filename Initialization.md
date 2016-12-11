@@ -11,6 +11,12 @@ window.js = new JS()
 JS_COMMUNICATOR.registerObject("js")
 ```
 
+**Arbitrary** number of parameters, representing the classes can be registered in one call, example:
+
+```
+JS_COMMUNICATOR.registerObject("js", "js2", "js3")
+```
+
 In order to succesfully register an object, the object must have a required **render()** function, which sends an array of UI objects to JSAPI, calling the **sendResponse()** function.
 
 ```
